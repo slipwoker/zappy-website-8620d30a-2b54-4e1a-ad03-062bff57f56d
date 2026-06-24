@@ -7,37 +7,37 @@
 ## Pages
 
 ### בית
-https://-8620d30a.zappy5.app
+https://example.com
 האתר שבו Food &amp; Recipes פוגש צילום אוכל מרהיב. דפדפו בין מתכונים קלים לארוחת ערב ותמונות שפותחות את התיאבון. התחילו לגלול ולבשל עוד היום!
 
 ### אוספי מתכונים
-https://-8620d30a.zappy5.app/recipe-collections
+https://example.com/recipe-collections
 אספנו עבורכם אוספי food &amp; recipes הכוללים מתכוני חזה עוף ומנות קלות לארוחת ערב, והכל בליווי צילומים שיהפכו כל בישול לחוויה. היכנסו ותנו לעיניים להוביל!
 
 ### אודות
-https://-8620d30a.zappy5.app/about
+https://example.com/about
 ב- Food &amp; Recipes שלנו, כל צילום מספר סיפור של תשוקה לאוכל. הכירו את החזון שמאחורי המתכונים והתמונות שמעוררות השראה במטבח. בואו להכיר אותנו מקרוב!
 
 ### צור קשר
-https://-8620d30a.zappy5.app/contact
+https://example.com/contact
 יש לכם רעיון למתכון או שאלה על easy dinner recipes? צרו קשר עם צוות תמונה בתיאבון ושתפו אותנו באהבה שלכם ל- food &amp; recipes. נשמח לשמוע מכם!
 
 ### תודה שפניתם | תמונה בתיאבון
-https://-8620d30a.zappy5.app/thank-you
+https://example.com/thank-you
 תמונה בתיאבון - תודה שפניתם | תמונה בתיאבון
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-8620d30a.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-8620d30a.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-8620d30a.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -47,8 +47,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://-8620d30a.zappy5.app/contact
-- Endpoint: https://-8620d30a.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -77,6 +77,6 @@ Food & Recipes
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-8620d30a.zappy5.app/sitemap.xml
-- Robots: https://-8620d30a.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-8620d30a.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt

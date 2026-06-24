@@ -2,13 +2,13 @@
 
 A visually-driven recipe website where food photography takes center stage. The site is built around showcasing recipes through beautiful, appetizing images that highlight each dish. The experience is image-first, making food discovery both inspiring and visually engaging.
 
-Source: https://-8620d30a.zappy5.app
+Source: https://example.com
 
 ---
 
 ## לגלות מתכונים דרך תמונות מעוררות תיאבון — תמונה בתיאבון
 
-URL: https://-8620d30a.zappy5.app
+URL: https://example.com
 Description: האתר שבו Food &amp; Recipes פוגש צילום אוכל מרהיב. דפדפו בין מתכונים קלים לארוחת ערב ותמונות שפותחות את התיאבון. התחילו לגלול ולבשל עוד היום!
 
 לגלות מתכונים דרך תמונות מעוררות תיאבון — תמונה בתיאבון
@@ -460,7 +460,7 @@ Description: האתר שבו Food &amp; Recipes פוגש צילום אוכל מ�
 
 ## אוספי מתכונים מצולמים שיעשו לכם חשק לבשל — תמונה בתיאבון
 
-URL: https://-8620d30a.zappy5.app/recipe-collections
+URL: https://example.com/recipe-collections
 Description: אספנו עבורכם אוספי food &amp; recipes הכוללים מתכוני חזה עוף ומנות קלות לארוחת ערב, והכל בליווי צילומים שיהפכו כל בישול לחוויה. היכנסו ותנו לעיניים להוביל!
 
 אוספי מתכונים מצולמים שיעשו לכם חשק לבשל — תמונה בתיאבון
@@ -816,7 +816,7 @@ Description: אספנו עבורכם אוספי food &amp; recipes הכוללי�
 
 ## הסיפור מאחורי התמונות הכי טעימות ברשת — תמונה בתיאבון
 
-URL: https://-8620d30a.zappy5.app/about
+URL: https://example.com/about
 Description: ב- Food &amp; Recipes שלנו, כל צילום מספר סיפור של תשוקה לאוכל. הכירו את החזון שמאחורי המתכונים והתמונות שמעוררות השראה במטבח. בואו להכיר אותנו מקרוב!
 
 הסיפור מאחורי התמונות הכי טעימות ברשת — תמונה בתיאבון
@@ -1189,7 +1189,7 @@ Description: ב- Food &amp; Recipes שלנו, כל צילום מספר סיפו�
 
 ## דברו איתנו על אוכל, צילום ומתכונים — תמונה בתיאבון
 
-URL: https://-8620d30a.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש לכם רעיון למתכון או שאלה על easy dinner recipes? צרו קשר עם צוות תמונה בתיאבון ושתפו אותנו באהבה שלכם ל- food &amp; recipes. נשמח לשמוע מכם!
 
 דברו איתנו על אוכל, צילום ומתכונים — תמונה בתיאבון
@@ -1512,7 +1512,7 @@ Description: יש לכם רעיון למתכון או שאלה על easy dinner 
 
 ## מדיניות פרטיות
 
-URL: https://-8620d30a.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -1776,7 +1776,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-8620d30a.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2049,7 +2049,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-8620d30a.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2341,7 +2341,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפניתם | תמונה בתיאבון
 
-URL: https://-8620d30a.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תמונה בתיאבון - תודה שפניתם | תמונה בתיאבון
 
 תודה שפניתם | תמונה בתיאבון
