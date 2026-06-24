@@ -1,0 +1,82 @@
+# תמונה בתיאבון — Generative Engine Optimization Map
+
+> A visually-driven recipe website where food photography takes center stage. The site is built around showcasing recipes through beautiful, appetizing images that highlight each dish. The experience is image-first, making food discovery both inspiring and visually engaging.
+
+---
+
+## Pages
+
+### בית
+https://-8620d30a.zappy5.app
+האתר שבו Food &amp; Recipes פוגש צילום אוכל מרהיב. דפדפו בין מתכונים קלים לארוחת ערב ותמונות שפותחות את התיאבון. התחילו לגלול ולבשל עוד היום!
+
+### אוספי מתכונים
+https://-8620d30a.zappy5.app/recipe-collections
+אספנו עבורכם אוספי food &amp; recipes הכוללים מתכוני חזה עוף ומנות קלות לארוחת ערב, והכל בליווי צילומים שיהפכו כל בישול לחוויה. היכנסו ותנו לעיניים להוביל!
+
+### אודות
+https://-8620d30a.zappy5.app/about
+ב- Food &amp; Recipes שלנו, כל צילום מספר סיפור של תשוקה לאוכל. הכירו את החזון שמאחורי המתכונים והתמונות שמעוררות השראה במטבח. בואו להכיר אותנו מקרוב!
+
+### צור קשר
+https://-8620d30a.zappy5.app/contact
+יש לכם רעיון למתכון או שאלה על easy dinner recipes? צרו קשר עם צוות תמונה בתיאבון ושתפו אותנו באהבה שלכם ל- food &amp; recipes. נשמח לשמוע מכם!
+
+### תודה שפניתם | תמונה בתיאבון
+https://-8620d30a.zappy5.app/thank-you
+תמונה בתיאבון - תודה שפניתם | תמונה בתיאבון
+
+## Legal & Policy
+
+### Privacy Policy
+https://-8620d30a.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-8620d30a.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-8620d30a.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-8620d30a.zappy5.app/contact
+- Endpoint: https://-8620d30a.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About תמונה בתיאבון
+A visually-driven recipe website where food photography takes center stage. The site is built around showcasing recipes through beautiful, appetizing images that highlight each dish. The experience is image-first, making food discovery both inspiring and visually engaging.
+
+## Target Audience
+- חובבי בישול ויזואלי
+- יוצרי תוכן בתחום המזון
+- בשלנים מודעי בריאות
+
+## Industry
+Food & Recipes
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-8620d30a.zappy5.app/sitemap.xml
+- Robots: https://-8620d30a.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-8620d30a.zappy5.app/llms-full.txt
